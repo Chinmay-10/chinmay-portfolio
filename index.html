@@ -1,53 +1,274 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f8f5">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Chinmay Patil — AI engineer working on Python, LLM applications, backend systems and practical AI tools.">
+<meta name="theme-color" content="#ffffff">
 <title>Chinmay Patil — AI Engineer | Portfolio</title>
 <link rel="canonical" href="https://chinmay-portfolio-henna.vercel.app/">
 <meta property="og:type" content="website"><meta property="og:title" content="Chinmay Patil — AI Engineer"><meta property="og:description" content="AI engineering portfolio: secure RAG, federated learning research, agent systems, and production video tools."><meta property="og:url" content="https://chinmay-portfolio-henna.vercel.app/">
-<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Chinmay Patil — AI Engineer"><meta name="twitter:description" content="Python, LLMs, secure RAG, federated learning and production AI tools.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f8f8f5;--white:#fff;--ink:#171717;--muted:#666963;--line:#e6e7e2;--soft:#f0f1ed;--green:#3c9c63}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:2px solid #3c9c63;outline-offset:4px}.container{width:min(1080px,calc(100% - 80px));margin:auto}.top{border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:700;letter-spacing:-.05em;font-size:19px;white-space:nowrap}.navlinks{display:flex;gap:30px;align-items:center}.navlinks a,.nav-right{font-size:13px;font-weight:600}.navlinks a:hover,.nav-right:hover,.textlink:hover{color:#367f50}.nav-right{display:inline-flex;align-items:center;gap:8px}.hero{padding:94px 0 70px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.hero h1{font-size:clamp(38px,5.1vw,64px);letter-spacing:-.065em;line-height:1.12;margin:0 0 22px;font-weight:700;max-width:750px}.hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:580px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 18px;border:1px solid #d8dad4;border-radius:6px;font-weight:600;font-size:13px;background:transparent;transition:background .15s}.button.primary{background:#171717;color:white;border-color:#171717}.button:hover{background:#e9eae5}.button.primary:hover{background:#343434}.availability{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;background:#f0f1ed;border:1px solid #e8e9e4;border-radius:30px;padding:8px 13px;font-size:12px;color:#555}.dot{width:8px;height:8px;border-radius:50%;background:#4eb36e;flex-shrink:0}.section{padding:42px 0 62px}.section h2{font-size:23px;line-height:1.3;letter-spacing:-.045em;margin:0 0 25px}.stack{padding-top:0;padding-bottom:54px}.stack h2{font-size:19px;margin-bottom:18px}.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{background:#eff0eb;border:1px solid #e9eae5;border-radius:5px;padding:7px 12px;font-size:12px;font-weight:600;color:#454943}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.project{border:1px solid var(--line);border-radius:9px;background:var(--white);overflow:hidden;display:flex;flex-direction:column;min-width:0}.project-art{height:190px;background:#efefea;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:25px}.art-window{width:100%;max-width:255px;border:1px solid #d8dad5;border-radius:7px;background:white;box-shadow:0 8px 20px #00000009;overflow:hidden}.art-top{height:25px;border-bottom:1px solid #eceeea;display:flex;align-items:center;gap:5px;padding:0 10px}.art-top i{width:5px;height:5px;border-radius:50%;background:#c5c8c2}.art-body{padding:13px}.art-title{height:8px;width:58%;background:#343a38;border-radius:2px;margin-bottom:12px}.art-line{height:6px;background:#e4e7e2;border-radius:2px;margin:6px 0}.art-line.short{width:57%}.art-pills{display:flex;gap:5px;margin-top:12px}.art-pills span{width:30%;height:17px;border-radius:3px;background:#e3e9e3}.art-video{display:flex;gap:7px}.art-video>span{flex:1;height:70px;border-radius:4px;background:linear-gradient(140deg,#e6e7e1,#c6cec5);position:relative}.art-video>span:after{content:'▶';position:absolute;inset:0;display:grid;place-items:center;color:#637367;font-size:13px}.art-flow{display:flex;align-items:center;gap:7px;justify-content:center}.art-flow span{font-size:10px;padding:10px 8px;border:1px solid #d9ddd7;background:white;border-radius:4px;font-weight:700}.art-flow b{color:#a5aca4}.art-table{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}.art-table span{height:16px;background:#e8ece6;border-radius:2px}.art-table span:nth-child(3n+1){background:#d5e3d7}.art-checks{display:flex;gap:5px;margin-top:10px}.art-checks span{height:8px;width:20%;background:#a4c8a9;border-radius:2px}.art-checks span:nth-child(3){background:#e8c8b7}.art-code{font:10px/1.8 monospace;background:#222925;color:#d6e3d9;border-radius:5px;padding:13px}.art-code .dim{color:#8fa394}.project-info{padding:18px 19px 21px;display:flex;flex-direction:column;flex:1}.project h3{font-size:14px;letter-spacing:-.01em;margin:0 0 8px}.project p{font-size:12px;color:var(--muted);margin:0 0 14px;line-height:1.65;flex:1}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.tags span{font-size:11px;background:#f3f4f0;border-radius:3px;padding:4px 7px;color:#60645e}.textlink{font-size:12px;font-weight:700;align-self:flex-start}.below{display:grid;grid-template-columns:1fr 1fr 1fr;gap:45px;border-top:1px solid var(--line);padding-top:55px;padding-bottom:80px}.below h2{font-size:21px;letter-spacing:-.04em;margin:0 0 18px}.below p{font-size:13px;color:var(--muted);margin:0 0 14px}.timeline{border-left:1px solid #cbd0c7;padding-left:19px;margin-left:5px}.job{position:relative;margin-bottom:23px}.job:before{content:'';position:absolute;left:-24px;top:7px;width:9px;height:9px;background:#9ea69c;border:2px solid var(--bg);border-radius:50%}.job strong{display:block;font-size:13px;line-height:1.5}.job small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.contact-title{font-size:24px;font-weight:700;line-height:1.25;letter-spacing:-.05em;margin:0 0 20px}.contact-details{margin-top:17px;display:grid;gap:9px}.contact-details a{font-size:12px;overflow-wrap:anywhere}.contact-details a:hover{color:#367f50}.footer{border-top:1px solid var(--line);padding:20px 0 30px;color:#797d77;font-size:12px}.footrow{display:flex;justify-content:space-between;gap:15px}.footrow a:hover{color:#171717}
-@media(max-width:850px){.container{width:min(100% - 44px,700px)}.hero{padding:72px 0 52px;grid-template-columns:1fr}.availability{justify-self:start;grid-row:1}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.below{grid-template-columns:1fr 1fr;gap:35px}.below>div:last-child{grid-column:1/-1}.navlinks{gap:17px}}
-@media(max-width:560px){.container{width:calc(100% - 36px)}.nav{height:66px}.logo{font-size:17px}.navlinks{gap:12px}.navlinks a{font-size:11px}.navlinks a:nth-child(3){display:none}.nav-right{display:none}.hero{padding:57px 0 45px;gap:22px}.hero h1{font-size:clamp(34px,9vw,48px);margin-bottom:17px}.hero p{font-size:15px}.stack{padding-bottom:38px}.section{padding:32px 0 42px}.section h2{font-size:21px}.projects{grid-template-columns:1fr;gap:16px}.project-art{height:205px}.below{grid-template-columns:1fr;gap:28px;padding-top:39px;padding-bottom:45px}.below>div:last-child{grid-column:auto}.footrow{flex-direction:column;gap:5px}.contact-title{font-size:24px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
-/* Project showcase: editorial, varied, deliberately restrained */
-.work-v2{padding-top:50px}.work-intro{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:30px}.work-kicker{font-size:10px;letter-spacing:.16em;font-weight:700;color:#777b74}.work-intro h2{font-size:clamp(32px,4.3vw,51px);letter-spacing:-.065em;line-height:1.12;margin:10px 0 0}.period{color:#6f9b79}.work-intro>p{font-size:12px;max-width:260px;color:#797d75;margin:0 0 6px}.work-list{display:grid;gap:15px}.work-feature{display:grid;grid-template-columns:1fr 1fr;min-height:395px;border-radius:8px;overflow:hidden;background:#1d2622;color:#fff}.work-feature-copy{display:flex;flex-direction:column;justify-content:space-between;padding:34px 36px;gap:35px}.work-meta{display:flex;gap:14px;align-items:center;font-size:10px;letter-spacing:.1em;font-weight:700;color:#8e9890}.work-index{color:#d5e2d8;font-size:12px}.work-feature h3{font-size:clamp(35px,4.5vw,57px);letter-spacing:-.07em;line-height:1.1;margin:0 0 16px}.title-muted{color:#a1b3a5}.work-feature-copy p{font-size:14px;line-height:1.8;color:#c0cac2;max-width:420px;margin:0 0 20px}.work-detail{display:flex;gap:7px;flex-wrap:wrap}.work-detail span{font-size:10px;font-weight:600;padding:6px 9px;border:1px solid #dce1d9;border-radius:4px;color:#687168}.work-feature .work-detail span{border-color:#48564b;color:#b8c8bb}.work-bottom{border-top:1px solid #39443c;padding-top:14px;display:flex;justify-content:space-between;gap:12px;color:#8e9f91;font-size:10px;letter-spacing:.04em}.work-feature-art{position:relative;background:#c8d4c9;overflow:hidden;display:flex;align-items:center;justify-content:center}.work-feature-art:before{content:'';position:absolute;width:440px;height:440px;border:1px solid #9bb29f;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}.work-feature-art:after{content:'';position:absolute;width:290px;height:290px;border:1px solid #9bb29f;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}.paper-sheet{position:absolute;background:#f9faf7;border:1px solid #d3ddd3;border-radius:4px;width:185px;height:220px;padding:23px;box-shadow:0 12px 30px #24362a20;z-index:1}.paper-back{transform:translate(-39px,-20px) rotate(-12deg);background:#e9f0e9}.paper-front{transform:translate(31px,19px) rotate(5deg)}.paper-tiny{font-size:9px;letter-spacing:.1em;color:#6f8773;font-weight:700}.paper-heading{width:80%;height:13px;background:#2d4734;margin:20px 0}.paper-rule{height:5px;border-radius:3px;background:#dce5dc;margin:10px 0}.paper-rule.short{width:60%}.paper-stamp{position:absolute;bottom:19px;right:17px;font-size:9px;line-height:1.2;letter-spacing:.07em;font-weight:800;color:#3b8251;border:2px solid #6ca27a;padding:7px 9px;transform:rotate(-8deg)}.paper-stamp span{font-size:17px;margin-left:5px}.art-corner{position:absolute;bottom:18px;right:19px;color:#56745c;font-size:9px;letter-spacing:.14em;font-weight:700;z-index:2}.work-research{display:grid;grid-template-columns:1.15fr .85fr;background:#f0f0eb;border:1px solid #e6e8e1;border-radius:8px;overflow:hidden;min-height:275px}.work-research-main{padding:32px 36px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.work-research .work-meta span:first-child{color:#4b6451}.work-research h3{font-size:clamp(27px,3.2vw,41px);line-height:1.1;letter-spacing:-.055em;margin:18px 0 12px}.work-research p{font-size:13px;color:#6e746b;max-width:390px;line-height:1.7;margin:0 0 18px}.research-art{position:relative;min-height:260px;display:grid;place-items:center;overflow:hidden;background:#e6e9e3}.orbit{position:absolute;border:1px solid #b9c7b9;border-radius:50%;width:230px;height:230px}.orbit-two{width:165px;height:165px}.orbit-three{width:310px;height:310px}.orbit:before{content:'';position:absolute;top:8%;left:14%;width:10px;height:10px;border-radius:50%;background:#688b71}.orbit-two:before{top:68%;left:1%;background:#a1b6a2}.orbit-three:before{top:42%;left:98%;background:#426e4d}.orbit-center{display:grid;place-items:center;position:relative;z-index:1;width:72px;height:72px;border-radius:50%;background:#263e2d;color:#e6f1e6;font-size:22px;font-weight:700;letter-spacing:-.06em}.orbit-label{position:absolute;bottom:18px;right:20px;font-size:9px;letter-spacing:.12em;font-weight:700;color:#6d7d70}.work-pair-label{display:flex;align-items:baseline;gap:15px;margin:24px 0 0}.work-pair-label>span{font-size:11px;color:#7b837b;font-weight:700}.work-pair-label h3{font-size:22px;letter-spacing:-.05em;margin:0}.work-pair{display:grid;grid-template-columns:1fr 1fr;gap:15px}.work-small{border:1px solid #e4e6df;border-radius:8px;background:#fff;padding:27px 30px;min-height:205px;display:flex;flex-direction:column}.work-small .work-meta{justify-content:space-between}.work-small h4{font-size:22px;letter-spacing:-.05em;line-height:1.25;margin:24px 0 10px}.work-arrow{color:#a9b4aa;font-weight:400}.work-small p{font-size:12px;line-height:1.7;color:#737871;margin:0 0 19px;flex:1}.work-company{display:grid;grid-template-columns:55px 1fr auto;gap:20px;align-items:start;padding:27px 30px;border:1px solid #e4e6df;border-radius:8px;background:#fff;margin-top:10px}.work-company-num{font-size:15px;color:#7c877d;font-weight:700}.work-company .work-meta{gap:18px}.work-company h3{font-size:28px;letter-spacing:-.06em;margin:11px 0 6px}.work-company p{font-size:12px;line-height:1.7;color:#747a73;max-width:520px;margin:0}.work-company-end{font-size:9px;letter-spacing:.08em;color:#8a9389;display:flex;flex-direction:column;align-items:end;gap:35px;white-space:nowrap}.company-mark{font-size:15px;letter-spacing:4px;color:#8aa88e}
-@media(max-width:850px){.work-feature{grid-template-columns:1fr 1fr}.work-feature-copy{padding:28px}.work-feature h3{font-size:39px}.work-research-main{padding:26px}.work-company{grid-template-columns:35px 1fr}.work-company-end{grid-column:2;align-items:start;gap:0}.work-small{padding:23px}}
-@media(max-width:620px){.work-v2{padding-top:25px}.work-intro{display:block;margin-bottom:20px}.work-intro h2{font-size:36px}.work-intro>p{margin-top:9px;max-width:none}.work-feature{grid-template-columns:1fr}.work-feature-copy{padding:27px;gap:27px}.work-feature h3{font-size:43px}.work-feature-art{height:245px;grid-row:1}.paper-sheet{transform-origin:center;scale:.78}.work-research{grid-template-columns:1fr}.work-research-main{padding:27px}.research-art{min-height:205px}.work-pair{grid-template-columns:1fr}.work-small{min-height:0;padding:23px}.work-small h4{margin-top:17px}.work-company{grid-template-columns:1fr;gap:8px;padding:24px}.work-company-num{font-size:11px}.work-company-end{grid-column:auto}.work-pair-label h3{font-size:20px}}
-.work-clipwise{display:grid;grid-template-columns:1.1fr .9fr;min-height:320px;border-radius:8px;overflow:hidden;background:#1d2622;color:#f4f8f3}.work-clipwise-copy{padding:34px 36px;display:flex;flex-direction:column;justify-content:space-between;gap:25px}.work-clipwise-copy h3{font-size:clamp(34px,4vw,50px);letter-spacing:-.065em;line-height:1.15;margin:0 0 13px}.work-clipwise-copy p{font-size:13px;line-height:1.8;color:#c0cac2;max-width:450px;margin:0 0 17px}.work-clipwise .work-detail span{border-color:#48564b;color:#b8c8bb}.work-clipwise-foot{border-top:1px solid #3a453d;padding-top:15px;font-size:11px;color:#9baa9c}.work-clipwise-visual{background:#c8d4c9;display:flex;align-items:center;justify-content:center;gap:13px;padding:20px}.film-frame{background:#243b2b;color:#dbe8dd;border:4px solid #dfe8df;box-shadow:0 10px 22px #1d302622;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:13px 8px}.film-frame>span{font-size:9px;letter-spacing:.1em;font-weight:700}.film-landscape{width:170px;height:115px}.film-portrait{width:88px;height:175px}.film-play{font-size:22px;color:#a8d0b1}.film-bars{display:flex;gap:4px;align-items:end;height:17px}.film-bars i{display:block;width:14px;height:6px;background:#769b7c;border-radius:2px}.film-bars i:nth-child(2){height:12px}.film-bars i:nth-child(3){height:8px}.film-bars i:nth-child(4){height:15px}.film-subtitles{font-size:8px;font-weight:700;background:#d8e8d9;color:#26402c;padding:4px}.film-arrow{font-size:25px;color:#59735e}@media(max-width:850px){.work-clipwise-copy{padding:27px}.film-landscape{width:120px;height:90px}.film-portrait{width:68px;height:140px}.film-frame>span{font-size:7px}}@media(max-width:620px){.work-clipwise{grid-template-columns:1fr}.work-clipwise-copy{padding:26px}.work-clipwise-visual{min-height:210px;grid-row:1}.film-landscape{width:150px;height:100px}.film-portrait{width:76px;height:150px}} .skip-link{position:absolute;top:-80px;left:12px;z-index:50;background:#171717;color:#fff;padding:10px 16px;border-radius:5px}.skip-link:focus{top:10px}.work-bottom a{color:#d5e2d8;text-decoration:underline;text-underline-offset:4px}.work-bottom a:hover{color:#fff}.work-clipwise-foot strong{display:block;font-size:10px;font-weight:500;margin-top:5px;color:#aab8ac}.navlinks a{padding:8px 0}.contact-details a{display:inline-block;min-height:28px}.navlinks a:focus-visible,.work-bottom a:focus-visible{outline:2px solid #3c9c63;outline-offset:4px}@media(max-width:380px){.logo{font-size:15px}.navlinks{gap:9px}.navlinks a{font-size:10px}.film-landscape{width:125px}.film-portrait{width:65px}.work-clipwise-visual{gap:8px}} </style>
+<meta name="twitter:card" content="summary">
+<!-- Adapted from the WebPortfolios.dev Minimal Portfolio Template (MIT License). https://www.webportfolios.dev/portfolio-templates/html/minimal-portfolio-template -->
+<script>
+(function(){let theme;try{theme=localStorage.getItem('theme')}catch(_){}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;})();
+</script>
+<style>/* 
+ Template by 
+  https://webportfolios.dev | MIT License
+*/
+
+:root[data-theme="light"] {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --accent-color: #5c98ff;
+  --skill-bg-color: #dddddd;
+  --svg-color: #767676;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #0f0f0f;
+  --text-color: #f5f5f5;
+  --accent-color: #5c98ff;
+  --skill-bg-color: #2a2a2a;
+  --svg-color: #b0b0b0;
+}
+
+#light-icon,
+#dark-icon {
+  display: none;
+}
+
+[data-theme="light"] #light-icon {
+  display: inline;
+}
+
+[data-theme="dark"] #dark-icon {
+  display: inline;
+}
+
+body {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 100px 40px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Lists */
+.socials-list,
+.project-skills,
+.project-links-list {
+  padding: 0px 0px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Removing defaults */
+ul li {
+  list-style: none;
+}
+
+button {
+  background: none;
+  color: inherit;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  outline: inherit;
+}
+
+.socials-item a svg,
+.project-links-item a svg {
+  color: var(--svg-color);
+}
+
+.socials-item a svg:hover,
+.project-links-item a svg:hover {
+  color: var(--accent-color);
+  cursor: pointer;
+}
+
+.name {
+  font-size: 27px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.description {
+  font-size: 19px;
+  margin-top: 8px;
+  margin-bottom: 0px;
+}
+
+h2 {
+  font-size: 19px;
+}
+
+.experience-section {
+  padding: 8px 0;
+}
+
+.experience-job-title {
+  margin-bottom: 2px;
+}
+
+.experience-job-info {
+  margin-top: 12px;
+}
+
+.project-skills li {
+  background-color: var(--skill-bg-color);
+  color: var(--svg-color);
+  padding: 2px 8px;
+  border-radius: 2px;
+}
+
+.project-title {
+  margin-bottom: 8px;
+}
+
+.project-description {
+  margin-top: 8px;
+}
+
+/* Adapted for Chinmay Patil's portfolio. */
+:root {font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size:15px; line-height:1.65; color-scheme:light; --muted:#5b5b5b; --rule:#e6e6e6; --accent-color:#2869c9;}
+:root[data-theme="light"]{--accent-color:#2869c9;--skill-bg-color:#f0f1f3;--svg-color:#525a64;--muted:#60646b;--rule:#e4e6e8;color-scheme:light}
+:root[data-theme="dark"]{--accent-color:#88b5ff;--skill-bg-color:#232323;--svg-color:#bbbbbb;--muted:#aaa;--rule:#303030;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{max-width:690px;margin:0 auto;padding:68px 28px 44px;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a{color:var(--accent-color);text-decoration:none;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent-color);outline-offset:5px;border-radius:2px}
+.header{justify-content:space-between;gap:20px;align-items:center}
+.name{font-size:32px;letter-spacing:-.045em;line-height:1.2;font-weight:650}
+#theme-toggle{display:grid;place-items:center;min-width:40px;min-height:40px;border:1px solid var(--rule);border-radius:7px;color:var(--svg-color)}
+#theme-toggle:hover{color:var(--accent-color)}
+.description{font-size:17px;font-weight:500;margin:8px 0 0}
+.intro{margin:13px 0 0;color:var(--muted);max-width:60ch}
+.socials-list{margin:18px 0 0;padding:0;gap:17px;align-items:center;flex-wrap:wrap}
+.socials-item a{display:inline-flex;align-items:center;gap:6px;color:var(--svg-color);font-size:13px;min-height:32px}
+.socials-item a:hover{color:var(--accent-color)}
+.socials-item svg{width:18px;height:18px;flex:none}
+nav{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:24px 0 0;padding:10px 0}
+nav a{color:var(--muted);font-size:13px;font-weight:500}
+main>section{padding:0;margin-top:36px}
+.section-heading{font-size:15px;font-weight:650;letter-spacing:-.01em;margin:0 0 18px;color:var(--text-color)}
+.experience-item{margin-bottom:24px}
+.experience-item:last-child{margin-bottom:0}
+.experience-job-title,.project-title{font-size:17px;font-weight:600;letter-spacing:-.025em;line-height:1.35;margin:0 0 5px}
+.experience-job-info{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0;font-size:13px;color:var(--muted)}
+.experience-item p:last-child{margin:7px 0 0;color:var(--muted)}
+.project-card{padding:0 0 21px;margin:0 0 21px;border-bottom:1px solid var(--rule)}
+.project-card:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
+.project-description{margin:6px 0 11px;color:var(--muted)}
+.project-skills{margin:0 0 9px;gap:6px;flex-wrap:wrap}
+.project-skills li{font-size:12px;border-radius:4px;padding:2px 8px;line-height:1.6}
+.project-links-list{margin:10px 0 0;gap:12px;align-items:center}
+.project-links-item a{font-size:13px;font-weight:500;display:inline-flex;gap:6px;align-items:center}
+.project-links-item svg{width:16px;height:16px}
+.project-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+#skills .project-skills{margin:0}
+#contact p{color:var(--muted);margin:0 0 10px}
+footer{margin-top:38px;padding-top:16px;border-top:1px solid var(--rule);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:480px){body{padding:40px 22px 28px}.name{font-size:28px}.description{font-size:16px}main>section{margin-top:30px}.socials-list{gap:14px}.experience-job-info{flex-direction:column;gap:1px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<a class="skip-link" href="#projects">Skip to selected work</a>
-<header class="top"><nav class="container nav" aria-label="Main navigation"><a class="logo" href="#home">CHINMAY PATIL</a><div class="navlinks"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div><a class="nav-right" href="https://github.com/Chinmay-10" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></header>
-<main class="container">
-<section class="hero" id="home"><div><h1>Building software<br>around AI.</h1><p>I'm Chinmay, an AI engineer working on Python backends, LLM applications and tools that solve real problems.</p><div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="mailto:patilchinmay100@gmail.com">Get in touch</a></div></div><div class="availability"><span class="dot" aria-hidden="true"></span>Open to full-time opportunities</div></section>
-<section class="stack" aria-label="Technical skills"><h2>Tech stack</h2><div class="chips"><span class="chip">Python</span><span class="chip">LLMs &amp; RAG</span><span class="chip">FastAPI</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">MCP</span><span class="chip">SQL</span><span class="chip">TypeScript</span><span class="chip">Next.js</span><span class="chip">Electron</span><span class="chip">JavaScript</span><span class="chip">pytest</span><span class="chip">Whisper</span><span class="chip">Ollama</span></div></section>
-<section class="section selected work-v2" id="projects">
-<div class="work-intro"><div><span class="work-kicker">THE WORK</span><h2>Things I've built<span class="period">.</span></h2></div><p>Some personal projects, research, and work I've done professionally.</p></div>
-<div class="work-list">
-<article class="work-feature">
-<div class="work-feature-copy"><div class="work-meta"><span class="work-index">01</span><span>FEATURED PROJECT</span></div><div><h3>PrivatAI<span class="title-muted">-RAG</span></h3><p>Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><div class="work-detail"><span>Role-based access</span><span>Audit logging</span><span>Docker</span></div></div><div class="work-bottom"><span>Personal project</span><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer" aria-label="View PrivatAI-RAG source code on GitHub">View source ↗</a></div></div>
-<div class="work-feature-art" aria-label="Abstract visual representation of document retrieval and access control"><div class="paper-sheet paper-back"><span class="paper-tiny">ACCESS POLICY</span><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div></div><div class="paper-sheet paper-front"><span class="paper-tiny">DOCUMENT 04</span><div class="paper-heading"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-stamp">ACCESS<br>VERIFIED <span>✓</span></div></div><span class="art-corner">PRIVATE BY DESIGN</span></div>
-</article>
-<article class="work-research"><div class="work-research-main"><div class="work-meta"><span class="work-index">02</span><span>RESEARCH · IEEE 2026</span></div><h3>Federated<br>Intrusion Detection<span class="period">.</span></h3><p>Studied how intrusion detection models can train across separate clients without sharing raw data.</p><div class="work-detail"><span>Federated learning</span><span>Network security</span></div></div><div class="research-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit-center">FL</div><span class="orbit-label">LOCAL TRAINING</span></div></article>
-<div class="work-pair-label"><span>03 — 04</span><h3>Systems &amp; experiments</h3></div>
-<div class="work-pair"><article class="work-small"><div class="work-meta"><span>03</span><span>AGENT SECURITY</span></div><h4>MandateGate</h4><p>Signed mandates, spending limits and replay protection for agent-initiated payments.</p><div class="work-detail"><span>Python</span><span>Ed25519</span><span>SQLite</span></div></article><article class="work-small"><div class="work-meta"><span>04</span><span>DECISION AUTOMATION</span></div><h4>Hybrid Reconciliation Agent</h4><p>Invoice reconciliation using fixed rules and LLM judgment, with confidence checks and an audit trail.</p><div class="work-detail"><span>Python</span><span>Groq</span><span>pytest</span></div></article></div>
-<div class="company-work-heading"><span class="work-kicker">BUILT AT EVERYMEDIA</span><h3>Professional work<span class="period">.</span></h3><p>Web, desktop and AI workflows for a media team.</p></div>
-<article class="work-clipwise"><div class="work-clipwise-copy"><div class="work-meta"><span>05 / PROFESSIONAL WORK</span><span>WEB + DESKTOP</span></div><div><h3>Clipwise<span class="period">.</span></h3><p>Built a web and desktop tool that turns long videos into captioned short clips. Uses local AI for transcription and clip selection, plus an MCP integration that lets editors work from Claude.</p><div class="work-detail"><span>Next.js / Electron</span><span>Whisper / Gemma</span><span>FFmpeg</span><span>MCP</span></div></div><span class="work-clipwise-foot">Other work at Everymedia: graphics automation and interactive MCP design tools. <strong>Internal company project — source code not public.</strong></span></div><div class="work-clipwise-visual" aria-hidden="true"><div class="film-frame film-landscape"><span>LONG VIDEO</span><div class="film-play">▶</div><div class="film-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="film-arrow">→</span><div class="film-frame film-portrait"><span>SHORT CLIP</span><div class="film-play">▶</div><div class="film-subtitles">CAPTIONED VIDEO</div></div></div></article>
-</div>
+<header id="home">
+ <div class="header"><h1 class="name">Chinmay Patil</h1><button id="theme-toggle" aria-label="Toggle Theme">
+          <!-- Light Mode SVG -->
+          <svg id="light-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-icon lucide-sun">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <!-- Dark Mode SVG -->
+          <svg id="dark-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon-icon lucide-moon">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        </div>
+ <p class="description">AI Engineer · LLM Applications &amp; Agentic Systems</p>
+ <p class="intro">I'm an AI engineer working on Python backends, LLM applications and tools that solve real problems. Currently an AI Engineer Intern at Everymedia Technologies in Mumbai, open to full-time opportunities.</p>
+ <ul class="socials-list" aria-label="Social links">
+ <li class="socials-item"><a href="https://github.com/Chinmay-10" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+         GitHub</a></li>
+ <li class="socials-item"><a href="https://www.linkedin.com/in/chinmay-patil-10xyz/" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin-icon lucide-linkedin">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+         LinkedIn</a></li>
+ <li class="socials-item"><a href="mailto:patilchinmay100@gmail.com">Email</a></li>
+ </ul>
+ <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="experience-section" id="experience" aria-labelledby="experience-heading">
+<h2 class="section-heading" id="experience-heading">Experience</h2>
+<article class="experience-item"><h3 class="experience-job-title">AI / Full-stack Engineer Intern</h3><p class="experience-job-info"><span>Everymedia Technologies</span><span>Oct 2026 – Present</span></p><p>Web and desktop AI tools, local models, MCP integrations and graphics automation.</p></article>
+<article class="experience-item"><h3 class="experience-job-title">AI Evaluation Task Developer · Contract</h3><p class="experience-job-info"><span>Parsewave</span><span>Jul 2026</span></p><p>Designed unambiguous model evaluation tasks with oracle solutions, realistic constraints and test cases to expose genuine reasoning failures.</p></article>
+<article class="experience-item"><h3 class="experience-job-title">Technology Development Intern</h3><p class="experience-job-info"><span>Cosmic Technology Lab</span><span>Jan – Jul 2026</span></p></article>
 </section>
-<section class="below" id="about">
-<div><h2>About</h2><p>I'm an Artificial Intelligence &amp; Data Science graduate based in the Mumbai area. I enjoy building and testing software that uses AI in useful, measurable ways.</p><p>My recent work includes web and desktop AI tools, graphics automation, MCP integrations, document retrieval and secure agent systems.</p></div>
-<div><h2>Experience</h2><div class="timeline"><div class="job"><strong>AI / Full-stack Engineer Intern</strong><small>Everymedia Technologies · Oct 2026 – Present</small><p>Web and desktop AI tools, local models, MCP integrations and graphics automation.</p></div><div class="job"><strong>AI Evaluation Task Developer · Contract</strong><small>Parsewave · Jul 2026</small><p>Designed unambiguous model evaluation tasks with oracle solutions, realistic constraints and test cases to expose genuine reasoning failures.</p></div><div class="job"><strong>Technology Development Intern</strong><small>Cosmic Technology Lab · Jan – Jul 2026</small></div></div></div>
-<div id="contact"><h2>Contact</h2><div class="contact-title">Let's get in touch.</div><a class="button primary" href="mailto:patilchinmay100@gmail.com?subject=AI%20Engineering%20Opportunity">✉ &nbsp; Send an email</a><div class="contact-details"><a href="mailto:patilchinmay100@gmail.com">patilchinmay100@gmail.com</a><a href="tel:+918767061131">+91 87670 61131</a><a href="https://www.linkedin.com/in/chinmay-patil-10xyz/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+<section class="projects-section" id="projects" aria-labelledby="projects-heading">
+<h2 class="section-heading" id="projects-heading">Projects</h2>
+<article class="project-card"><h3 class="project-title">PrivatAI-RAG</h3><p class="project-description">Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><ul class="project-skills" aria-label="Technologies"><li>FastAPI</li><li>Qdrant</li><li>Ollama</li><li>RBAC</li><li>Audit logging</li><li>Docker</li></ul><ul class="project-links-list"><li class="project-links-item"><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+         Source code</a></li></ul></article>
+<article class="project-card"><h3 class="project-title">Federated Intrusion Detection</h3><p class="project-description">Studied how intrusion detection models can train across separate clients without sharing raw data.</p><ul class="project-skills" aria-label="Technologies"><li>Federated learning</li><li>Network security</li><li>IEEE 2026</li></ul><ul class="project-links-list"><li class="project-links-item"><a href="https://github.com/Chinmay-10/FedIDS-CyberPhysicalSystems" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+         Source code</a></li></ul></article>
+<article class="project-card"><h3 class="project-title">Hybrid Reconciliation Agent</h3><p class="project-description">Invoice reconciliation using fixed rules and LLM judgment, with confidence checks and an audit trail.</p><ul class="project-skills" aria-label="Technologies"><li>Python</li><li>Groq</li><li>pytest</li></ul><ul class="project-links-list"><li class="project-links-item"><a href="https://github.com/Chinmay-10/hybrid-reconciliation-agent" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+         Source code</a></li></ul></article>
+<article class="project-card"><h3 class="project-title">MandateGate</h3><p class="project-description">Signed mandates, spending limits and replay protection for agent-initiated payments.</p><ul class="project-skills" aria-label="Technologies"><li>Python</li><li>Ed25519</li><li>SQLite</li></ul></article>
+<article class="project-card"><h3 class="project-title">Clipwise</h3><p class="project-description">Built a web and desktop tool that turns long videos into captioned short clips. Uses local AI for transcription and clip selection, plus an MCP integration that lets editors work from Claude.</p><ul class="project-skills" aria-label="Technologies"><li>Next.js</li><li>Electron</li><li>Whisper</li><li>Gemma</li><li>FFmpeg</li><li>MCP</li></ul><p class="project-note">Internal company project — source code not public. Other work at Everymedia: graphics automation and interactive MCP design tools.</p></article>
+</section>
+<section id="skills" aria-labelledby="skills-heading"><h2 class="section-heading" id="skills-heading">Tech stack</h2>
+<ul class="project-skills" aria-label="Technologies"><li>Python</li><li>LLMs &amp; RAG</li><li>FastAPI</li><li>Docker</li><li>Git</li><li>MCP</li><li>SQL</li><li>TypeScript</li><li>Next.js</li><li>Electron</li><li>JavaScript</li><li>pytest</li><li>Whisper</li><li>Ollama</li></ul>
+</section>
+<section id="about" aria-labelledby="about-heading"><h2 class="section-heading" id="about-heading">About</h2>
+<p class="project-description">I'm an Artificial Intelligence &amp; Data Science graduate based in the Mumbai area. I enjoy building and testing software that uses AI in useful, measurable ways.</p>
+<p class="project-description">My recent work includes web and desktop AI tools, graphics automation, MCP integrations, document retrieval and secure agent systems.</p>
+</section>
+<section id="contact" aria-labelledby="contact-heading"><h2 class="section-heading" id="contact-heading">Contact</h2>
+<p><a href="mailto:patilchinmay100@gmail.com?subject=AI%20Engineering%20Opportunity">patilchinmay100@gmail.com</a></p>
+<p><a href="tel:+918767061131">+91 87670 61131</a> · <a href="https://www.linkedin.com/in/chinmay-patil-10xyz/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
 </section>
 </main>
-<footer class="footer"><div class="container footrow"><span>© 2026 Chinmay Patil</span><a href="https://github.com/Chinmay-10" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
-</body></html>
+<footer><span>© 2026 Chinmay Patil</span><a href="#home">Back to top ↑</a></footer>
+<script>
+const root=document.documentElement;
+const toggleButton=document.getElementById('theme-toggle');
+function syncTheme(){const dark=root.dataset.theme==='dark';toggleButton.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');toggleButton.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#0f0f0f':'#ffffff';}
+toggleButton.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(_){}syncTheme();});
+syncTheme();
+</script>
+</body>
+</html>
