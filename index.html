@@ -291,6 +291,137 @@ body{font-variant-numeric:lining-nums}
 .contact-extra{align-items:flex-start;margin-top:12px}
 }
 @media(max-width:360px){.site-nav{gap:12px}.cv-button{padding:6px 8px}.socials-list{gap:9px}}
+
+/* Palette and responsive refinement: crisp ink, cobalt blue, purpose-specific diagrams. */
+:root[data-theme="light"]{
+ --bg-color:#ffffff;--text-color:#172033;--muted:#4e5b70;--rule:#dce3ee;--skill-bg-color:#f0f4fa;--svg-color:#465674;--accent-color:#2355bd;
+}
+:root[data-theme="dark"]{
+ --bg-color:#101624;--text-color:#eff4ff;--muted:#b5c1d6;--rule:#2c3850;--skill-bg-color:#202b40;--svg-color:#c0cde2;--accent-color:#97bcff;
+}
+body{max-width:1080px;padding:48px 32px 40px}
+.name{color:var(--text-color)}
+.description{color:var(--text-color)}
+.intro{font-size:16px}
+.cv-button{background:#2455bf;border-color:#2455bf;color:white;padding:8px 14px}
+.cv-button:hover{background:#18439e;border-color:#18439e;color:white}
+[data-theme=dark] .cv-button{background:#9cbfff;border-color:#9cbfff;color:#122245}
+[data-theme=dark] .cv-button:hover{background:#bcd3ff;color:#122245}
+.status-dot{background:#16a36b}
+.site-nav .nav-link[aria-current=location]{color:var(--accent-color);border-bottom-color:var(--accent-color)}
+.section-heading{font-size:25px;color:var(--text-color)}
+.work-list{gap:20px}
+.work-feature,.work-clipwise,.work-research,.work-small{border-radius:10px}
+.work-feature{background:#152a51;color:#fff;grid-template-columns:1fr 1fr}
+.work-feature .work-meta{color:#b7cffd}
+.work-feature h3,.work-clipwise h3{color:#fff}
+.work-feature .title-muted{color:#a5c7ff}
+.work-feature-copy p,.work-clipwise-copy p{font-size:15px;color:#dbe6fa}
+.work-feature .work-detail span{border-color:#4b6894;color:#d1e1ff}
+.work-feature-copy p.evidence,.work-clipwise-copy p.evidence{color:#dce8ff;font-size:13px}
+.work-bottom{border-top-color:#3b557f;color:#b6c9e5;font-size:12px}
+.work-bottom a{color:#d7e7ff;font-weight:600}
+.work-feature-art{background:#dbeaff}
+.work-feature-art:before,.work-feature-art:after{border-color:#a6c4ee}
+.paper-sheet{background:#fff;border-color:#b6c8e7;box-shadow:0 12px 25px #1e3a6630}
+.paper-back{background:#eff6ff}
+.paper-tiny{color:#315e9f}
+.paper-heading{background:#254b85}
+.paper-rule{background:#dce8f8}
+.paper-stamp{border-color:#3072c8;color:#2358a3}
+.visual-flow{color:#244b85}
+.visual-flow span{background:#f3f8ff;border-color:#9fbce8;color:#244b85}
+.work-research{background:#f7f6ff;border-color:#e1dcf6}
+.work-research .work-meta span:first-child{color:#6253b7}
+.work-research p{color:#4f526c;font-size:15px}
+.work-research .work-detail span{border-color:#d5cff0;color:#5f518c}
+.work-research .research-metrics strong{color:#5343aa}
+.research-metrics span{color:#585973;font-size:12px}
+.research-art{background:#eae6ff}
+.orbit{border-color:#bbb0ec}
+.orbit:before{background:#7863c7}
+.orbit-two:before{background:#9b86e4}
+.orbit-three:before{background:#5143a7}
+.orbit-center{background:#5a47b8;color:#fff;box-shadow:0 8px 22px #5143a72b}
+.research-art .fl-label{background:#fbfaff;border-color:#bdafe9;color:#51449a}
+.orbit-label{color:#5d4ea1}
+.work-small{border-color:#dde5f0;background:#fff}
+.work-small .work-meta{color:#127268}
+.work-small:nth-child(2) .work-meta{color:#9e580e}
+.work-small p{color:#4e5b70;font-size:14px}
+.work-small .work-detail span{border-color:#d9e4ec;color:#4e5b70}
+.work-small .small-evidence strong{color:#127268;font-size:18px}
+.work-small:nth-child(2) .small-evidence strong{color:#9e580e}
+.mini-flow{background:#e8f7f4;border-color:#c6e6df;color:#0f635b}
+.mini-flow span{border-color:#b4ded3;background:#fff;color:#0f635b}
+.work-small:nth-child(2) .mini-flow{background:#fff4e4;border-color:#f1d8b2;color:#8a531c}
+.work-small:nth-child(2) .mini-flow span{border-color:#efcf9e;color:#8a531c}
+.work-clipwise{background:#24244f;color:#fff}
+.work-clipwise .work-meta{color:#c7c3f7}
+.work-clipwise .work-detail span{color:#e2dfff;border-color:#5b5a89}
+.work-clipwise-foot{color:#d3d2ec;border-top-color:#56557d;font-size:12px}
+.work-clipwise-foot strong{color:#cecae9}
+.work-clipwise-visual{background:#e1def7}
+.film-frame{background:#343269;color:#f2efff;border-color:#f5f3ff;box-shadow:0 10px 22px #29245125}
+.film-play{color:#bdb5ff}
+.film-bars i{background:#a79ae8}
+.film-subtitles{background:#efeaff;color:#3e317f}
+.film-arrow{color:#6353a9}
+.work-clipwise-visual .visual-flow span{background:#f5f2ff;border-color:#bcb0e8;color:#554598}
+.work-clipwise-visual .visual-flow{color:#554598}
+.source-link{font-size:13px}
+[data-theme=dark] .work-feature{border-color:#405a88}
+[data-theme=dark] .work-clipwise{border-color:#535181}
+[data-theme=dark] .work-research{background:#23233d;border-color:#464369}
+[data-theme=dark] .work-research .work-meta span:first-child{color:#c2b6ff}
+[data-theme=dark] .work-research p,[data-theme=dark] .research-metrics span{color:#d5d1ec}
+[data-theme=dark] .work-research .research-metrics strong{color:#c8bdff}
+[data-theme=dark] .work-research .work-detail span{color:#dad3fa;border-color:#615b85}
+[data-theme=dark] .work-small{background:#172235;border-color:#34415a}
+[data-theme=dark] .work-small .work-meta,[data-theme=dark] .work-small .small-evidence strong{color:#75d5c3}
+[data-theme=dark] .work-small:nth-child(2) .work-meta,[data-theme=dark] .work-small:nth-child(2) .small-evidence strong{color:#f8ca82}
+[data-theme=dark] .work-small p{color:#c5d0e5}
+[data-theme=dark] .work-small .work-detail span{color:#d3def0;border-color:#475873}
+[data-theme=dark] .mini-flow{background:#203f42;border-color:#35665e;color:#c5f5e9}
+[data-theme=dark] .mini-flow span{background:#193237;border-color:#4c776f;color:#d0f7ec}
+[data-theme=dark] .work-small:nth-child(2) .mini-flow{background:#433627;border-color:#6d5535;color:#f9dbad}
+[data-theme=dark] .work-small:nth-child(2) .mini-flow span{background:#32291f;border-color:#856744;color:#ffe2b5}
+@media(max-width:850px){
+ body{padding:32px 24px}
+ .work-feature-copy,.work-clipwise-copy,.work-research-main{padding:26px}
+ .work-feature h3,.work-clipwise-copy h3{font-size:36px}
+ .work-research h3{font-size:30px}
+ .work-list{gap:16px}
+}
+@media(max-width:720px){
+ body{padding:28px 20px}
+ .work-feature,.work-research,.work-clipwise{grid-template-columns:minmax(0,1fr)}
+ .work-feature-art{height:265px;grid-row:1}
+ .work-clipwise-visual{grid-row:1;min-height:220px}
+ .research-art{min-height:235px}
+ .work-pair{grid-template-columns:minmax(0,1fr)}
+ .work-feature-copy,.work-research-main,.work-clipwise-copy{padding:24px}
+ .work-feature h3,.work-clipwise-copy h3{font-size:36px}
+ .work-small{padding:24px}
+ .work-feature-art .paper-sheet{scale:.78;margin-top:-25px}
+ .work-list{gap:16px}
+ .work-bottom{font-size:12px}
+ .availability{width:100%;margin-left:0}
+ .section-heading{font-size:23px}
+ .visual-flow{bottom:11px}
+ .visual-flow span{font-size:10px;padding:5px}
+ .film-landscape{width:150px;height:100px}
+ .film-portrait{width:76px;height:150px}
+}
+@media(max-width:360px){
+ body{padding:23px 14px}
+ .work-feature-copy,.work-research-main,.work-clipwise-copy,.work-small{padding:20px}
+ .visual-flow{gap:3px;left:5px;right:5px}
+ .visual-flow span{font-size:9px;padding:4px}
+ .film-landscape{width:125px}
+ .film-portrait{width:65px}
+ .site-nav{gap:12px}
+}
 </style>
 </head>
 <body>
@@ -336,7 +467,7 @@ body{font-variant-numeric:lining-nums}
 <section class="section selected work-v2" id="projects" aria-labelledby="projects-heading">
 <h2 class="section-heading" id="projects-heading">Projects</h2><div class="work-list">
 <article class="work-feature">
-<div class="work-feature-copy"><div class="work-meta"><span>FEATURED PROJECT</span></div><div><h3>PrivatAI<span class="title-muted">-RAG</span></h3><p>Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><div class="work-detail"><span>FastAPI</span><span>Qdrant</span><span>Ollama</span><span>RBAC</span></div><p class="evidence"><strong>4</strong> Docker Compose services · local inference with no external LLM API dependency.</p></div><div class="work-bottom"><span>Open source</span><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer" aria-label="View PrivatAI-RAG source code on GitHub">View source ↗</a></div></div>
+<div class="work-feature-copy"><div class="work-meta"><span>FEATURED PROJECT</span></div><div><h3>PrivatAI<span class="title-muted">-RAG</span></h3><p>Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><div class="work-detail"><span>FastAPI</span><span>Qdrant</span><span>Ollama</span><span>RBAC</span></div><p class="evidence"><strong>4</strong> Docker Compose services · local inference with no external LLM API dependency.</p></div><div class="work-bottom"><span>Public repository</span><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer" aria-label="View PrivatAI-RAG source code on GitHub">View source ↗</a></div></div>
 <div class="work-feature-art" aria-label="Abstract visual representation of document retrieval and access control"><div class="paper-sheet paper-back"><span class="paper-tiny">ACCESS POLICY</span><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div></div><div class="paper-sheet paper-front"><span class="paper-tiny">DOCUMENT 04</span><div class="paper-heading"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-stamp">ACCESS<br>VERIFIED <span>✓</span></div></div><div class="visual-flow" aria-label="Question, access policy, vector retrieval, local answer"><span>Question</span><b>→</b><span>RBAC</span><b>→</b><span>Qdrant</span><b>→</b><span>Local LLM</span></div></div>
 </article>
 <article class="work-research"><div class="work-research-main"><div class="work-meta"><span>RESEARCH · IEEE 2026</span></div><h3>Federated<br>Intrusion Detection</h3><p>Studied how intrusion detection models can train across separate clients without sharing raw data.</p><div class="work-detail"><span>Federated learning</span><span>Network security</span></div><div class="research-metrics"><div><strong>18.41% → 58.45%</strong><span>Worst-performing client accuracy</span></div><div><strong>−47%</strong><span>Inter-client performance variance</span></div></div><a class="source-link" href="https://github.com/Chinmay-10/FedIDS-CyberPhysicalSystems" target="_blank" rel="noopener noreferrer">View research code ↗</a></div><div class="research-art" aria-label="Federated training: local clients exchange model updates with an aggregator; raw data remains local."><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit-center">FL</div><span class="orbit-label">MODEL UPDATES ONLY</span><div class="fl-label fl-one">Client A</div><div class="fl-label fl-two">Client B</div><div class="fl-label fl-three">Client C</div></div></article>
@@ -358,7 +489,7 @@ body{font-variant-numeric:lining-nums}
 <script>
 const root=document.documentElement;
 const toggleButton=document.getElementById('theme-toggle');
-function syncTheme(){const dark=root.dataset.theme==='dark';toggleButton.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');toggleButton.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#0f0f0f':'#ffffff';}
+function syncTheme(){const dark=root.dataset.theme==='dark';toggleButton.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');toggleButton.setAttribute('aria-pressed',String(dark));document.querySelector('meta[name="theme-color"]').content=dark?'#101624':'#ffffff';}
 toggleButton.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(_){}syncTheme();});
 syncTheme();
 </script>
