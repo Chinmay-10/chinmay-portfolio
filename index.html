@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Chinmay Patil — AI engineer working on Python, LLM applications, backend systems and practical AI tools.">
+<meta name="description" content="Chinmay Patil — AI and ML engineer building LLM applications, agentic systems, RAG and Python backends.">
 <meta name="theme-color" content="#ffffff">
-<title>Chinmay Patil — AI Engineer | Portfolio</title>
+<title>Chinmay Patil — AI &amp; ML Engineer</title>
 <link rel="canonical" href="https://chinmay-portfolio-henna.vercel.app/">
-<meta property="og:type" content="website"><meta property="og:title" content="Chinmay Patil — AI Engineer"><meta property="og:description" content="AI engineering portfolio: secure RAG, federated learning research, agent systems, and production video tools."><meta property="og:url" content="https://chinmay-portfolio-henna.vercel.app/">
+<meta property="og:type" content="website"><meta property="og:title" content="Chinmay Patil — AI &amp; ML Engineer"><meta property="og:description" content="AI engineering portfolio: secure RAG, federated learning research, agent systems, and production video tools."><meta property="og:url" content="https://chinmay-portfolio-henna.vercel.app/">
 <meta name="twitter:card" content="summary">
 <!-- Adapted from the WebPortfolios.dev Minimal Portfolio Template (MIT License). https://www.webportfolios.dev/portfolio-templates/html/minimal-portfolio-template -->
 <script>
@@ -228,6 +228,69 @@ main>section{margin-top:38px}.section-heading{font-size:23px;letter-spacing:-.03
 @media(max-width:760px){body{padding:30px 22px}.name{font-size:34px}.availability{margin-left:0}.work-feature-copy,.work-clipwise-copy{padding:24px}.work-feature h3{font-size:36px}.work-research h3{font-size:30px}.work-small{padding:22px}}
 @media(max-width:620px){.work-feature,.work-research,.work-clipwise{grid-template-columns:1fr}.work-feature-art{height:270px;grid-row:1}.work-clipwise-visual{grid-row:1;min-height:225px}.work-feature-art .paper-sheet{margin-top:-22px}.work-pair{grid-template-columns:1fr}.research-art{min-height:235px}.work-research-main{padding:24px}.work-feature h3{font-size:38px}.work-clipwise-copy h3{font-size:36px}.visual-flow{gap:4px}.visual-flow span{font-size:10px;padding:5px}.work-meta{font-size:10px}nav{gap:16px}.section-heading{font-size:22px}}
 @media(max-width:360px){body{padding:26px 14px}.visual-flow span{padding:4px;font-size:9px}.mini-flow span{font-size:10px}}
+
+
+/* Finishing details: straightforward editorial layout, not card-heavy. */
+:root[data-theme=light]{--accent-color:#325f4c}
+:root[data-theme=dark]{--accent-color:#a6d0af}
+body{font-variant-numeric:lining-nums}
+.header .name{font-size:42px}
+.description{font-weight:550;letter-spacing:-.014em}
+.socials-list{gap:15px;align-items:center}
+.cv-item{margin-left:2px}
+.cv-button{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border:1px solid var(--rule);background:var(--skill-bg-color);border-radius:6px;font-size:13px;font-weight:600;color:var(--text-color);line-height:1.4;min-height:35px}
+.cv-button:hover{border-color:var(--accent-color);color:var(--accent-color);text-decoration:none}
+.cv-button svg{width:16px;height:16px;flex:none}
+.site-nav{gap:24px;padding:0;margin-top:25px}
+.site-nav .nav-link{padding:12px 0 10px;position:relative;font-size:14px;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px}
+.site-nav .nav-link:hover,.site-nav .nav-link:focus-visible{border-bottom-color:var(--accent-color);color:var(--text-color)}
+.site-nav .nav-link[aria-current=location]{border-bottom-color:var(--accent-color);color:var(--text-color)}
+.section-heading{font-size:24px;letter-spacing:-.04em;line-height:1.3;margin:0 0 20px}
+#projects .section-heading{margin-bottom:18px}
+#experience,#skills,#about,#contact{padding-top:27px;margin-top:39px}
+.experience-item{display:grid;grid-template-columns:165px 1fr;gap:23px;padding:19px 0;border-bottom:1px solid var(--rule);margin:0;max-width:none}
+.experience-item:first-of-type{padding-top:1px}
+.experience-item:last-child{border-bottom:none;padding-bottom:0}
+.role-date{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
+.experience-job-title{font-size:17px;margin:0 0 4px}
+.role-company{font-size:14px;font-weight:550;color:var(--text-color);margin:0}
+.experience-item p.role-summary{margin:7px 0 0;color:var(--muted);max-width:75ch;font-size:14px;line-height:1.65}
+.skill-groups{display:grid;grid-template-columns:1fr 1fr;column-gap:36px;row-gap:0;margin:0}
+.skill-groups div{border-bottom:1px solid var(--rule);padding:13px 0}
+.skill-groups div:nth-child(-n+2){padding-top:0}
+.skill-groups div:nth-last-child(-n+2){border-bottom:0;padding-bottom:0}
+.skill-groups dt{font-size:14px;font-weight:650;margin:0 0 5px}
+.skill-groups dd{font-size:14px;line-height:1.75;color:var(--muted);margin:0}
+.about-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:42px}
+.about-copy p{line-height:1.75;margin:0 0 9px;color:var(--muted)}
+.education{border-left:1px solid var(--rule);padding-left:24px}
+.education h3{font-size:14px;font-weight:650;margin:0 0 8px}
+.education p{margin:2px 0;color:var(--muted);font-size:13px;line-height:1.55}
+.education p.degree{color:var(--text-color);font-size:15px;font-weight:600}
+.education p.education-date{margin-top:8px;font-size:12px}
+.contact-layout{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+.contact-layout p{margin:0 0 10px}
+.contact-email{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:550;min-height:35px}
+.contact-email svg{flex:none}
+.contact-extra{display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:13px}
+.source-link,.work-bottom a{text-underline-offset:3px}
+.work-meta{letter-spacing:.075em}
+@media(max-width:620px){
+.header .name{font-size:34px}.description{font-size:16px}
+.site-nav{gap:16px}.site-nav .nav-link{font-size:13px}
+.cv-item{margin-left:0}.socials-list{gap:12px}
+.availability{width:100%}
+.section-heading{font-size:22px}
+.experience-item{display:block;padding:16px 0}
+.role-date{margin-bottom:4px;font-size:12px}
+.skill-groups,.about-layout,.contact-layout{grid-template-columns:1fr;gap:0}
+.skill-groups div{padding:12px 0!important;border-bottom:1px solid var(--rule)!important}
+.skill-groups div:first-child{padding-top:0!important}
+.skill-groups div:last-child{border-bottom:0!important;padding-bottom:0!important}
+.education{padding:16px 0 0;border-left:0;border-top:1px solid var(--rule);margin-top:12px}
+.contact-extra{align-items:flex-start;margin-top:12px}
+}
+@media(max-width:360px){.site-nav{gap:12px}.cv-button{padding:6px 8px}.socials-list{gap:9px}}
 </style>
 </head>
 <body>
@@ -251,7 +314,7 @@ main>section{margin-top:38px}.section-heading{font-size:23px;letter-spacing:-.03
           </svg>
         </button>
         </div>
- <p class="description">AI Engineer · LLM Applications &amp; Agentic Systems</p>
+ <p class="description">AI Engineer · ML Engineer · LLM Applications &amp; Agentic Systems</p>
  <p class="intro">I build Python backends, LLM applications and practical AI tools. Currently an AI Engineer Intern at Everymedia Technologies, Mumbai.</p>
  <ul class="socials-list" aria-label="Social links">
  <li class="socials-item"><a href="https://github.com/Chinmay-10" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github">
@@ -265,39 +328,31 @@ main>section{margin-top:38px}.section-heading{font-size:23px;letter-spacing:-.03
             <circle cx="4" cy="4" r="2"></circle>
           </svg>
          LinkedIn</a></li>
- <li class="socials-item"><a href="mailto:patilchinmay100@gmail.com">Email</a></li>
- <li class="socials-item availability"><span class="status-dot" aria-hidden="true"></span>Open to full-time opportunities</li></ul>
- <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <li class="socials-item"><a href="mailto:patilchinmay100@gmail.com"><svg viewbox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg> Email</a></li>
+ <li class="cv-item"><a class="cv-button" href="/Chinmay_Patil_CV.pdf" download="Chinmay_Patil_CV.pdf"><svg viewbox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"></path></svg> Download CV</a></li><li class="socials-item availability"><span class="status-dot" aria-hidden="true"></span>Open to full-time opportunities</li></ul>
+ <nav aria-label="Main navigation" class="site-nav"><a href="#projects" class="nav-link">Projects</a><a href="#experience" class="nav-link">Experience</a><a href="#skills" class="nav-link">Skills</a><a href="#about" class="nav-link">About</a><a href="#contact" class="nav-link">Contact</a></nav>
 </header>
 <main>
 <section class="section selected work-v2" id="projects" aria-labelledby="projects-heading">
-<h2 class="section-heading" id="projects-heading">Selected projects</h2><div class="work-list">
+<h2 class="section-heading" id="projects-heading">Projects</h2><div class="work-list">
 <article class="work-feature">
-<div class="work-feature-copy"><div class="work-meta"><span>FEATURED PROJECT</span></div><div><h3>PrivatAI<span class="title-muted">-RAG</span></h3><p>Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><div class="work-detail"><span>FastAPI</span><span>Qdrant</span><span>Ollama</span><span>RBAC</span></div><p class="evidence"><strong>4</strong> Docker Compose services · local inference with no external LLM API dependency.</p></div><div class="work-bottom"><span>Personal project</span><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer" aria-label="View PrivatAI-RAG source code on GitHub">View source ↗</a></div></div>
+<div class="work-feature-copy"><div class="work-meta"><span>FEATURED PROJECT</span></div><div><h3>PrivatAI<span class="title-muted">-RAG</span></h3><p>Private document search with permissions built in. Users can ask questions across documents without accessing information outside their role.</p><div class="work-detail"><span>FastAPI</span><span>Qdrant</span><span>Ollama</span><span>RBAC</span></div><p class="evidence"><strong>4</strong> Docker Compose services · local inference with no external LLM API dependency.</p></div><div class="work-bottom"><span>Open source</span><a href="https://github.com/Chinmay-10/privatai-rag" target="_blank" rel="noopener noreferrer" aria-label="View PrivatAI-RAG source code on GitHub">View source ↗</a></div></div>
 <div class="work-feature-art" aria-label="Abstract visual representation of document retrieval and access control"><div class="paper-sheet paper-back"><span class="paper-tiny">ACCESS POLICY</span><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div></div><div class="paper-sheet paper-front"><span class="paper-tiny">DOCUMENT 04</span><div class="paper-heading"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-rule"></div><div class="paper-rule short"></div><div class="paper-stamp">ACCESS<br>VERIFIED <span>✓</span></div></div><div class="visual-flow" aria-label="Question, access policy, vector retrieval, local answer"><span>Question</span><b>→</b><span>RBAC</span><b>→</b><span>Qdrant</span><b>→</b><span>Local LLM</span></div></div>
 </article>
-<article class="work-research"><div class="work-research-main"><div class="work-meta"><span>RESEARCH · IEEE 2026</span></div><h3>Federated<br>Intrusion Detection<span class="period">.</span></h3><p>Studied how intrusion detection models can train across separate clients without sharing raw data.</p><div class="work-detail"><span>Federated learning</span><span>Network security</span></div><div class="research-metrics"><div><strong>18.41% → 58.45%</strong><span>Worst-performing client accuracy</span></div><div><strong>−47%</strong><span>Inter-client performance variance</span></div></div><a class="source-link" href="https://github.com/Chinmay-10/FedIDS-CyberPhysicalSystems" target="_blank" rel="noopener noreferrer">View research code ↗</a></div><div class="research-art" aria-label="Federated training: local clients exchange model updates with an aggregator; raw data remains local."><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit-center">FL</div><span class="orbit-label">MODEL UPDATES ONLY</span><div class="fl-label fl-one">Client A</div><div class="fl-label fl-two">Client B</div><div class="fl-label fl-three">Client C</div></div></article>
+<article class="work-research"><div class="work-research-main"><div class="work-meta"><span>RESEARCH · IEEE 2026</span></div><h3>Federated<br>Intrusion Detection</h3><p>Studied how intrusion detection models can train across separate clients without sharing raw data.</p><div class="work-detail"><span>Federated learning</span><span>Network security</span></div><div class="research-metrics"><div><strong>18.41% → 58.45%</strong><span>Worst-performing client accuracy</span></div><div><strong>−47%</strong><span>Inter-client performance variance</span></div></div><a class="source-link" href="https://github.com/Chinmay-10/FedIDS-CyberPhysicalSystems" target="_blank" rel="noopener noreferrer">View research code ↗</a></div><div class="research-art" aria-label="Federated training: local clients exchange model updates with an aggregator; raw data remains local."><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="orbit-center">FL</div><span class="orbit-label">MODEL UPDATES ONLY</span><div class="fl-label fl-one">Client A</div><div class="fl-label fl-two">Client B</div><div class="fl-label fl-three">Client C</div></div></article>
 <div class="work-pair"><article class="work-small"><div class="work-meta"><span>DECISION AUTOMATION</span></div><h3>Hybrid Reconciliation Agent</h3><p>Invoice reconciliation using fixed rules and LLM judgment, with confidence checks and an audit trail.</p><div class="mini-flow" aria-label="Simplified workflow"><span>Invoice + PO</span><b aria-hidden="true">→</b><span>Rules / LLM</span><b aria-hidden="true">→</b><span>Resolve</span></div><div class="work-detail"><span>Python</span><span>Groq</span><span>pytest</span></div><p class="small-evidence"><strong>17</strong> passing automated tests · 23 synthetic observations</p><a class="source-link" href="https://github.com/Chinmay-10/hybrid-reconciliation-agent" target="_blank" rel="noopener noreferrer">View source ↗</a></article><article class="work-small"><div class="work-meta"><span>AGENT SECURITY</span></div><h3>MandateGate</h3><p>Signed mandates, spending limits and replay protection for agent-initiated payments.</p><div class="mini-flow" aria-label="Simplified workflow"><span>Signed mandate</span><b aria-hidden="true">→</b><span>Verify scope</span><b aria-hidden="true">→</b><span>Authorize</span></div><div class="work-detail"><span>Python</span><span>Ed25519</span><span>SQLite</span></div><p class="small-evidence"><strong>108</strong> passing tests in latest recorded run</p></article></div>
-<article class="work-clipwise"><div class="work-clipwise-copy"><div class="work-meta"><span>EVERYMEDIA · INTERNAL</span><span>WEB + DESKTOP</span></div><div><h3>Clipwise<span class="period">.</span></h3><p>Built a web and desktop tool that turns long videos into captioned short clips. Uses local AI for transcription and clip selection, plus an MCP integration that lets editors work from Claude.</p><div class="work-detail"><span>Next.js / Electron</span><span>Whisper / Gemma</span><span>FFmpeg</span><span>MCP</span></div><p class="evidence"><strong>5 clips</strong> selected per video · transcript reuse and FFmpeg pre-extraction to reduce repeat processing.</p></div><span class="work-clipwise-foot">Also built an internal outreach CRM with template generation, graphics automation and MCP integrations. <strong>Internal company work — source code not public.</strong></span></div><div class="work-clipwise-visual" aria-label="Long video to short captioned clips"><div class="film-frame film-landscape"><span>LONG VIDEO</span><div class="film-play">▶</div><div class="film-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="film-arrow">→</span><div class="film-frame film-portrait"><span>SHORT CLIP</span><div class="film-play">▶</div><div class="film-subtitles">CAPTIONED VIDEO</div></div><div class="visual-flow"><span>Transcribe</span><b>→</b><span>Select hooks</span><b>→</b><span>Render clips</span></div></div></article>
+<article class="work-clipwise"><div class="work-clipwise-copy"><div class="work-meta"><span>EVERYMEDIA · INTERNAL</span><span>WEB + DESKTOP</span></div><div><h3>Clipwise</h3><p>Built a web and desktop tool that turns long videos into captioned short clips. Uses local AI for transcription and clip selection, plus an MCP integration that lets editors work from Claude.</p><div class="work-detail"><span>Next.js / Electron</span><span>Whisper / Gemma</span><span>FFmpeg</span><span>MCP</span></div><p class="evidence"><strong>5 clips</strong> selected per video · transcript reuse and FFmpeg pre-extraction to reduce repeat processing.</p></div><span class="work-clipwise-foot">Also built an internal outreach CRM with template generation, graphics automation and MCP integrations. <strong>Internal company work — source code not public.</strong></span></div><div class="work-clipwise-visual" aria-label="Long video to short captioned clips"><div class="film-frame film-landscape"><span>LONG VIDEO</span><div class="film-play">▶</div><div class="film-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="film-arrow">→</span><div class="film-frame film-portrait"><span>SHORT CLIP</span><div class="film-play">▶</div><div class="film-subtitles">CAPTIONED VIDEO</div></div><div class="visual-flow"><span>Transcribe</span><b>→</b><span>Select hooks</span><b>→</b><span>Render clips</span></div></div></article>
 </div>
 </section>
 <section class="experience-section" id="experience" aria-labelledby="experience-heading">
 <h2 class="section-heading" id="experience-heading">Experience</h2>
-<article class="experience-item"><h3 class="experience-job-title">AI / Full-stack Engineer Intern</h3><p class="experience-job-info"><span>Everymedia Technologies</span><span>Oct 2026 – Present</span></p><p>Built Clipwise (AI video repurposing), internal CRM and outreach templates, MCP integrations and graphics automation.</p></article>
-<article class="experience-item"><h3 class="experience-job-title">AI Evaluation Task Developer · Contract</h3><p class="experience-job-info"><span>Parsewave</span><span>Jul 2026</span></p><p>Designed unambiguous model evaluation tasks with oracle solutions, realistic constraints and test cases to expose genuine reasoning failures.</p></article>
-<article class="experience-item"><h3 class="experience-job-title">Technology Development Intern</h3><p class="experience-job-info"><span>Cosmic Technology Lab</span><span>Jan – Jul 2026</span></p></article>
+<article class="experience-item"><div class="role-date">Oct 2026 – Present</div><div class="role-content"><h3 class="experience-job-title">AI Engineer Intern</h3><p class="role-company">Everymedia Technologies</p><p class="role-summary">Built Clipwise (AI video repurposing), internal CRM and outreach templates, MCP integrations and graphics automation.</p></div></article>
+<article class="experience-item"><div class="role-date">Jul 2026</div><div class="role-content"><h3 class="experience-job-title">AI Evaluation Task Developer · Contract</h3><p class="role-company">Parsewave</p><p class="role-summary">Designed unambiguous model evaluation tasks with oracle solutions, realistic constraints and test cases to expose genuine reasoning failures.</p></div></article>
+<article class="experience-item"><div class="role-date">Jan – Jun 2026</div><div class="role-content"><h3 class="experience-job-title">AI Pipeline Engineer Intern</h3><p class="role-company">Cosmic Technology Lab</p><p class="role-summary">Developed FastAPI backend services, document retrieval pipelines, authentication and integrations for AI applications.</p></div></article>
 </section>
-<section id="skills" aria-labelledby="skills-heading"><h2 class="section-heading" id="skills-heading">Tech stack</h2>
-<ul class="project-skills" aria-label="Technologies"><li>Python</li><li>LLMs &amp; RAG</li><li>FastAPI</li><li>Docker</li><li>Git</li><li>MCP</li><li>SQL</li><li>TypeScript</li><li>Next.js</li><li>Electron</li><li>JavaScript</li><li>pytest</li><li>Whisper</li><li>Ollama</li></ul>
-</section>
-<section id="about" aria-labelledby="about-heading"><h2 class="section-heading" id="about-heading">About</h2>
-<p class="project-description">I'm an Artificial Intelligence &amp; Data Science graduate based in the Mumbai area. I enjoy building and testing software that uses AI in useful, measurable ways.</p>
-<p class="project-description">My recent work includes web and desktop AI tools, graphics automation, MCP integrations, document retrieval and secure agent systems.</p>
-</section>
-<section id="contact" aria-labelledby="contact-heading"><h2 class="section-heading" id="contact-heading">Contact</h2>
-<p><a href="mailto:patilchinmay100@gmail.com?subject=AI%20Engineering%20Opportunity">patilchinmay100@gmail.com</a></p>
-<p><a href="tel:+918767061131">+91 87670 61131</a> · <a href="https://www.linkedin.com/in/chinmay-patil-10xyz/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-</section>
+<section id="skills" aria-labelledby="skills-heading"><h2 class="section-heading" id="skills-heading">Skills</h2><dl class="skill-groups"><div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL</dd></div><div><dt>AI &amp; ML</dt><dd>LLMs, RAG, AI agents, MCP, tool calling, LangChain, LangGraph, LLM evaluation, Whisper, Ollama</dd></div><div><dt>Backend &amp; frontend</dt><dd>FastAPI, REST APIs, Next.js, React, Node.js, Electron, JWT, RBAC</dd></div><div><dt>Data &amp; infrastructure</dt><dd>PostgreSQL, MySQL, SQLite, Qdrant, FAISS, Docker, Git, GitHub Actions, CI/CD, Linux, Pytest</dd></div></dl></section>
+<section id="about" aria-labelledby="about-heading"><h2 class="section-heading" id="about-heading">About</h2><div class="about-layout"><div class="about-copy"><p>I’m an Artificial Intelligence &amp; Data Science graduate based in the Mumbai area. I enjoy building and testing software that uses AI in useful, measurable ways.</p><p>My recent work includes AI applications, secure agent systems, federated learning research and tools for real business workflows.</p></div><div class="education"><h3>Education</h3><p class="degree">Bachelor of Engineering</p><p>Artificial Intelligence &amp; Data Science</p><p>New Horizon Institute of Technology and Management</p><p class="education-date">Nov 2022 – May 2026 · Thane, India</p></div></div></section>
+<section id="contact" aria-labelledby="contact-heading"><h2 class="section-heading" id="contact-heading">Contact</h2><div class="contact-layout"><div><p>Interested in AI or ML engineering roles and collaborations.</p><a class="contact-email" href="mailto:patilchinmay100@gmail.com"><svg viewbox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg> patilchinmay100@gmail.com</a></div><div class="contact-extra"><a href="tel:+918767061131">+91 87670 61131</a><a href="https://www.linkedin.com/in/chinmay-patil-10xyz/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></section>
 </main>
 <footer><span>© 2026 Chinmay Patil</span><a href="#home">Back to top ↑</a></footer>
 <script>
@@ -307,5 +362,20 @@ function syncTheme(){const dark=root.dataset.theme==='dark';toggleButton.setAttr
 toggleButton.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(_){}syncTheme();});
 syncTheme();
 </script>
-</body>
+<script>
+(function(){
+const links=[...document.querySelectorAll('.nav-link')];
+function mark(){
+ let active=links[0];
+ for(const link of links){
+  const section=document.getElementById(link.hash.slice(1));
+  if(section && section.getBoundingClientRect().top<=150)active=link;
+ }
+ for(const link of links){if(link===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');}
+}
+let ticking=false;
+window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(()=>{mark();ticking=false;});ticking=true;}},{passive:true});
+mark();
+})();
+</script></body>
 </html>
